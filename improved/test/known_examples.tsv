@@ -1,0 +1,43 @@
+example	role	file	where	dep	regressors	quantity	term	printed
+auto_mpg	settled	auto.dta	Stata manual [R] rreg, example 1	mpg	weight foreign	steps	-	.80280176 .2915438 .08911171 .02697328 | .29186818 .11988101 .03315872 .00721325
+auto_mpg	settled	auto.dta	Stata manual [R] rreg, example 1	mpg	weight foreign	n	-	74
+auto_mpg	settled	auto.dta	Stata manual [R] rreg, example 1	mpg	weight foreign	b	-	-.0063976 -3.182639 40.64022
+auto_mpg	settled	auto.dta	Stata manual [R] rreg, example 1	mpg	weight foreign	se	-	.0003718 .627964 1.263841
+auto_mpg	settled	auto.dta	Stata manual [R] rreg, example 1	mpg	weight foreign	low	-	-.007139 -4.434763 38.1202
+auto_mpg	settled	auto.dta	Stata manual [R] rreg, example 1	mpg	weight foreign	high	-	-.0056562 -1.930514 43.16025
+auto_mpg	settled	auto.dta	Stata manual [R] rreg, technical note	mpg	weight foreign	weights	smallest 7	0 0 0 .04429567 .08241943 .10443129 .28141296
+auto_mean	settled	auto.dta	Stata manual [R] rreg, example 2	mpg		steps	-	.64471879 .05098336 .0099887 | .25197391 .00358606
+auto_mean	settled	auto.dta	Stata manual [R] rreg, example 2	mpg		b	-	20.68825
+auto_mean	settled	auto.dta	Stata manual [R] rreg, example 2	mpg		se	-	.641813
+auto_mean	settled	auto.dta	Stata manual [R] rreg, example 2	mpg		low	-	19.40912
+auto_mean	settled	auto.dta	Stata manual [R] rreg, example 2	mpg		high	-	21.96738
+crime	settled	crime.dta	UCLA, Robust Regression, Stata Data Analysis Examples	crime	poverty single	steps	-	.66846346 .11288069 .01810715 | .29167992 .10354281 .01421094 .0033545
+crime	settled	crime.dta	UCLA, Robust Regression, Stata Data Analysis Examples	crime	poverty single	n	-	50
+crime	settled	crime.dta	UCLA, Robust Regression, Stata Data Analysis Examples	crime	poverty single	b	-	10.36971 142.6339 -1160.931
+crime	settled	crime.dta	UCLA, Robust Regression, Stata Data Analysis Examples	crime	poverty single	se	-	7.629288 22.17042 224.2564
+crime	settled	crime.dta	UCLA, Robust Regression, Stata Data Analysis Examples	crime	poverty single	low	-	-4.978432 98.03276 -1612.076
+crime	settled	crime.dta	UCLA, Robust Regression, Stata Data Analysis Examples	crime	poverty single	high	-	25.71786 187.235 -709.7849
+crime	settled	crime.dta	UCLA, Robust Regression, Stata Data Analysis Examples	crime	poverty single	weights	smallest 7	.02638862 .11772218 .59144513 .66441582 .67960728 .69124917 .69766511
+schools	held out	elemapi2.dta	UCLA, Regression with Stata, chapter 4	api00	acs_k3 acs_46 full enroll	n	-	395
+schools	held out	elemapi2.dta	UCLA, Regression with Stata, chapter 4	api00	acs_k3 acs_46 full enroll	b	-	6.110881 6.254708 4.796072 -.1092586 -6.788183
+schools	held out	elemapi2.dta	UCLA, Regression with Stata, chapter 4	api00	acs_k3 acs_46 full enroll	se	-	4.658131 1.631587 .4414563 .0287239 90.5336
+schools	held out	elemapi2.dta	UCLA, Regression with Stata, chapter 4	api00	acs_k3 acs_46 full enroll	low	-	-3.047308 3.046901 3.92814 -.1657316 -184.7832
+schools	held out	elemapi2.dta	UCLA, Regression with Stata, chapter 4	api00	acs_k3 acs_46 full enroll	high	-	15.26907 9.462516 5.664004 -.0527855 171.2068
+air_lnhc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc	steps	-	.58511763 .12109939 .07054585 .02080019 | .20680335 .06324705 .05913415 .02922746 .01978239 .01178611 .0036652
+air_lnhc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc	b	-	19.45727 891.75
+air_lnhc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc	se	-	6.553716 19.59571
+air_lnhc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc	low	-	6.338583 852.525
+air_lnhc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc	high	-	32.57596 930.9751
+air_hc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	steps	-	.47764579 .01386864 | .15809529 .00210305
+air_hc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	n	-	60
+air_hc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	b	-	-.1138386 944.1757
+air_hc	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	se	-	.089299 8.818254
+air_hc_cut	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	steps	-	.63453732 .23102242 .04856842 | .26244177 .10250554 .01126607 .00181083
+air_hc_cut	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	n	-	57
+air_hc_cut	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	b	-	1.408462 918.531
+air_hc_cut	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	se	-	.3529216 10.21261
+air_hc_cut	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	low	-	.7011917 898.0645
+air_hc_cut	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	hc	high	-	2.115733 938.9975
+air_five	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc rain jan educ srnonw	steps	-	.45915614 .04128307 | .14223798 .00447933
+air_five	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc rain jan educ srnonw	b	-	17.76648 2.317299 -2.110483 -19.10964 26.21364 1001.758
+air_five	held out	airpol.dta	UCLA, Regression with Graphics (Hamilton), chapter 6	mort	lnhc rain jan educ srnonw	se	-	4.625325 .6382043 .5029979 6.190165 4.38846 82.48887

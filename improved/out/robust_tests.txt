@@ -1,0 +1,50 @@
+PASS  auto_mpg (settled) steps: ours 0.8028018 0.2915438 0.08911171 0.02697328 0.2918682 0.119881 0.03315872 0.007213247 | printed .80280176 .2915438 .08911171 .02697328 .29186818 .11988101 .03315872 .00721325
+PASS  auto_mpg (settled) n: ours 74 | printed 74
+PASS  auto_mpg (settled) b: ours -0.006397598 -3.182639 40.64022 | printed -.0063976 -3.182639 40.64022
+PASS  auto_mpg (settled) se: ours 0.0003718273 0.627964 1.263841 | printed .0003718 .627964 1.263841
+PASS  auto_mpg (settled) low: ours -0.007139001 -4.434763 38.1202 | printed -.007139 -4.434763 38.1202
+PASS  auto_mpg (settled) high: ours -0.005656196 -1.930514 43.16025 | printed -.0056562 -1.930514 43.16025
+PASS  auto_mpg (settled) weights: ours 0 0 0 0.04429567 0.08241943 0.1044313 0.281413 | printed 0 0 0 .04429567 .08241943 .10443129 .28141296
+PASS  auto_mean (settled) steps: ours 0.6447188 0.05098336 0.009988699 0.2519739 0.003586064 | printed .64471879 .05098336 .0099887 .25197391 .00358606
+PASS  auto_mean (settled) b: ours 20.68825 | printed 20.68825
+PASS  auto_mean (settled) se: ours 0.641813 | printed .641813
+PASS  auto_mean (settled) low: ours 19.40912 | printed 19.40912
+PASS  auto_mean (settled) high: ours 21.96738 | printed 21.96738
+PASS  crime (settled) steps: ours 0.6684635 0.1128807 0.01810715 0.2916799 0.1035428 0.01421094 0.003354496 | printed .66846346 .11288069 .01810715 .29167992 .10354281 .01421094 .0033545
+PASS  crime (settled) n: ours 50 | printed 50
+PASS  crime (settled) b: ours 10.36971 142.6339 -1160.931 | printed 10.36971 142.6339 -1160.931
+PASS  crime (settled) se: ours 7.629288 22.17042 224.2564 | printed 7.629288 22.17042 224.2564
+PASS  crime (settled) low: ours -4.978432 98.03276 -1612.076 | printed -4.978432 98.03276 -1612.076
+PASS  crime (settled) high: ours 25.71786 187.235 -709.7849 | printed 25.71786 187.235 -709.7849
+PASS  crime (settled) weights: ours 0.02638862 0.1177222 0.5914451 0.6644158 0.6796073 0.6912492 0.6976651 | printed .02638862 .11772218 .59144513 .66441582 .67960728 .69124917 .69766511
+PASS  schools (held out) n: ours 395 | printed 395
+PASS  schools (held out) b: ours 6.110881 6.254708 4.796072 -0.1092586 -6.788183 | printed 6.110881 6.254708 4.796072 -.1092586 -6.788183
+PASS  schools (held out) se: ours 4.658131 1.631587 0.4414563 0.0287239 90.5336 | printed 4.658131 1.631587 .4414563 .0287239 90.5336
+PASS  schools (held out) low: ours -3.047309 3.046901 3.92814 -0.1657316 -184.7832 | printed -3.047308 3.046901 3.92814 -.1657316 -184.7832
+PASS  schools (held out) high: ours 15.26907 9.462516 5.664004 -0.05278551 171.2068 | printed 15.26907 9.462516 5.664004 -.0527855 171.2068
+PASS  air_lnhc (held out) steps: ours 0.5851176 0.1210994 0.07054585 0.02080019 0.2068033 0.06324705 0.05913415 0.02922746 0.01978239 0.01178611 0.003665204 | printed .58511763 .12109939 .07054585 .02080019 .20680335 .06324705 .05913415 .02922746 .01978239 .01178611 .0036652
+PASS  air_lnhc (held out) b: ours 19.45727 891.75 | printed 19.45727 891.75
+PASS  air_lnhc (held out) se: ours 6.553716 19.59571 | printed 6.553716 19.59571
+PASS  air_lnhc (held out) low: ours 6.338583 852.525 | printed 6.338583 852.525
+PASS  air_lnhc (held out) high: ours 32.57596 930.9751 | printed 32.57596 930.9751
+PASS  air_hc (held out) steps: ours 0.4776458 0.01386864 0.1580953 0.002103051 | printed .47764579 .01386864 .15809529 .00210305
+PASS  air_hc (held out) n: ours 60 | printed 60
+PASS  air_hc (held out) b: ours -0.1138386 944.1757 | printed -.1138386 944.1757
+PASS  air_hc (held out) se: ours 0.08929898 8.818254 | printed .089299 8.818254
+PASS  air_hc_cut (held out) steps: ours 0.6345373 0.2310224 0.04856842 0.2624418 0.1025055 0.01126607 0.001810829 | printed .63453732 .23102242 .04856842 .26244177 .10250554 .01126607 .00181083
+PASS  air_hc_cut (held out) n: ours 57 | printed 57
+PASS  air_hc_cut (held out) b: ours 1.408462 918.531 | printed 1.408462 918.531
+PASS  air_hc_cut (held out) se: ours 0.3529216 10.21261 | printed .3529216 10.21261
+PASS  air_hc_cut (held out) low: ours 0.7011917 898.0645 | printed .7011917 898.0645
+PASS  air_hc_cut (held out) high: ours 2.115733 938.9975 | printed 2.115733 938.9975
+PASS  air_five (held out) steps: ours 0.4591561 0.04128307 0.142238 0.004479325 | printed .45915614 .04128307 .14223798 .00447933
+PASS  air_five (held out) b: ours 17.76648 2.317299 -2.110483 -19.10964 26.21364 1001.758 | printed 17.76648 2.317299 -2.110483 -19.10964 26.21364 1001.758
+PASS  air_five (held out) se: ours 4.625325 0.6382043 0.5029979 6.190165 4.38846 82.48887 | printed 4.625325 .6382043 .5029979 6.190165 4.38846 82.48887
+PASS  made up: no outlier, no biweight down-weighting (huge tune): least squares, coefficients and errors: 1.38223e-14
+PASS  made up: ordinary noise, default tune: distance to least squares, in errors: 0.297409
+PASS  made up: one wild point in the middle: Cook's distance: 0.483374
+PASS  made up: one wild point in the middle: its weight: 0
+PASS  made up: one wild point in the middle: slope against the clean slope 0.5: 0.492174
+PASS  made up: a far wild point with Cook's distance above 1: observations left of 41: 40
+PASS  made up: ... and its weight is missing: 1
+PASS  made up: scale and shift of y: largest change of a weight: 1.02141e-14

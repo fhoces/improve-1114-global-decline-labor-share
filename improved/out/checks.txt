@@ -1,0 +1,39 @@
+PASS  [decides]  tests of the robust regression on public Stata outputs and made-up cases: ours 50 passed | authors 50 tests
+PASS  [decides]  Table I row (i), countries: ours 58 | authors 58
+PASS  [decides]  Table I row (i), elasticity: ours 1.2466014 | authors 1.25
+PASS  [decides]  Table I row (i), standard error: ours 0.0795173 | authors 0.08
+PASS  [decides]  Table I row (i), 90% interval, low: ours 1.1136070 | authors 1.11
+PASS  [decides]  Table I row (i), 90% interval, high: ours 1.3795957 | authors 1.38
+PASS  Table I row (ii), countries: ours 54 | authors 54
+PASS  Table I row (ii), elasticity: ours 1.2925111 | authors 1.29
+PASS  Table I row (ii), standard error: ours 0.0683904 | authors 0.07
+PASS  Table I row (ii), 90% interval, low: ours 1.1779784 | authors 1.18
+PASS  Table I row (ii), 90% interval, high: ours 1.4070437 | authors 1.41
+PASS  Table I row (iii), countries: ours 50 | authors 50
+PASS  Table I row (iii), elasticity: ours 1.1995256 | authors 1.20
+PASS  Table I row (iii), standard error: ours 0.0816290 | authors 0.08
+PASS  Table I row (iii), 90% interval, low: ours 1.0626155 | authors 1.06
+PASS  Table I row (iii), 90% interval, high: ours 1.3364358 | authors 1.34
+PASS  Table I row (iv), countries: ours 47 | authors 47
+PASS  Table I row (iv), elasticity: ours 1.3077236 | authors 1.31
+PASS  Table I row (iv), standard error: ours 0.0643721 | authors 0.06
+PASS  Table I row (iv), 90% interval, low: ours 1.1996153 | authors 1.20
+PASS  Table I row (iv), 90% interval, high: ours 1.4158319 | authors 1.42
+PASS  exact form minus rows (i) to (iv), lowest: ours -0.03463 | authors -0.035
+PASS  exact form minus rows (i) to (iv), highest: ours 0.00840 | authors 0.008
+PASS  text, corporate labor share only: ours 1.3210993 | authors 1.32
+PASS  text, overall labor share: the interval holds 1: ours 1.0256, 0.9411 to 1.1100 | authors not significant
+PASS  text and Figure VIII, least squares without the outliers: ours 0.2843609 | authors 0.28
+PASS  countries with a weight of 0.25 or less: ours Kazakhstan, Kyrgyzstan, Niger | authors Kazakhstan, Kyrgyzstan, Niger
+PASS  footnote 20, median of the elasticities by country: ours 1.4074354 | authors 1.41
+
+Tests that must fail (rounds to 1.25?). If one gives 1.25, the error and the interval of row (i) must agree too: they decide above.
+DIFFERENT, as wanted  least squares: 1.01785, error 0.1063, interval 0.8401 to 1.1956 | robust regression of the authors 1.25
+DIFFERENT, as wanted  usual robust regression, Huber 1.345: 1.11764 | robust regression of the authors 1.25
+SAME  usual robust regression, biweight 4.685: 1.24693 | robust regression of the authors 1.25
+NOTE  usual biweight against the authors' command, elasticity: row (i) 1.2469 against 1.2466; row (ii) 1.2931 against 1.2925; row (iii) 1.1951 against 1.1995; row (iv) 1.3069 against 1.3077
+
+Last step, no match rule ("roughly half" is a phrase)
+SHOWN  sigma 1.247 (ours): -2.47 points, 0.49 of 5 points
+SHOWN  sigma 1.114 (ours, low end): -1.14 points, 0.23 of 5 points
+SHOWN  sigma 1.380 (ours, high end): -3.80 points, 0.76 of 5 points

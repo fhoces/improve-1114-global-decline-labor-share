@@ -1,0 +1,74 @@
+FROZEN, part 1. Written Fri Dec 25 11:00:39 PST 2026, before any run on the study's data and before any line of our code was written.
+
+Main number: the elasticity between capital and labor of Table I row (i), equation (19), command
+  the robust regression of Replication.do line 681, tuning 7, level 90 (the command itself is left out of this public copy).
+  Target in print (article page 87/88, Table I): 1.25, standard error 0.08, 90 percent interval 1.11 to 1.38, 58 countries.
+  "Roughly half" (abstract) is shown beside it and does not decide: it is a phrase, not a number.
+
+Match rule, word for word from the plan: "the slope rounds to 1.25 and the count is 58. Tests that must fail or be
+  shown to pass: least squares without weights, and the usual robust regression with default tuning. If one of them
+  also rounds to 1.25, the standard error and the interval must match too."
+Stops, word for word: "The count of countries is not 58." "The slope misses 1.25 after the robust regression passed its
+  own tests: file as a miss, do not tune."
+Level by the plan: 6 if the rule holds, 5 if the robust regression does not agree.
+
+Tests that must fail (reported either way): (a) least squares on the 58 countries; (b) the usual robust regression
+  (Huber weights alone, and Tukey's biweight as in MASS::rlm / statsmodels, default tuning).
+
+What was already seen of the result: the printed Tables I and II, the text of the article (1.32 with corporate data only; the overall
+  labor share gives no significant result), the scoring agent's arithmetic 2.5 of 5 points, and the names of three countries
+  the article says get little weight (Kazakhstan, Kyrgyzstan, Niger). No run on the data by anyone in this project.
+
+Data steps: Replication.do lines 1 to 26 and 595 to 681, in the order of the code.
+  - "clear all; set type double": every new variable of the do-file is double. Variables of the data file keep the type they are stored in
+    and are widened to double before arithmetic. So no rounding to single precision in our data steps.
+  - Missing values: a missing operand or a division by 0 gives missing; log of a number not above 0 gives missing.
+  - Order of the replacements of lines 625 to 630 is kept (subcls==1 overwrites CCOMPP and CGVA).
+  - Trends: least squares of the log on the year, by country, times 10. Rows with either variable missing are dropped before.
+  - "duplicates drop" is done on the kept variables, as in the code, so a country with two labels would count twice.
+
+Order of the work on the robust regression: written from the manual entry [R] rreg (public PDF, stata.com/manuals/rrreg.pdf),
+  tested only on published examples with a known Stata output (auto.dta in the manual entry; crime data on UCLA's
+  page) and on made-up cases. What the manual leaves open is settled on those examples alone and written in part 2,
+  before the routine sees the study's data.
+
+FROZEN, part 2: the robust regression. Written Fri Dec 25 11:04:01 PST 2026, after the routine passed its tests and before it saw the study's data.
+sha256 of code/robust.py at this moment: 4c5448da85c596072eb494f30e707148be0c93a5df03fc17fc4ba6b67b58b3d9
+Every step:
+  start          least squares, no weights, constant included.
+  Cook's distance  e^2 h / (k s^2 (1-h)^2), s^2 = SSR/(n-k), k counts the constant. Above 1: the observation leaves for good, its weight is
+                 missing, and it is not in n. Computed once.
+  Huber steps    first weights 1. Weighted fit; M = median |e - median(e)| of unweighted residuals, middle of two for an even n;
+                 weight 1 if |e| <= 2M, else 2M/|e|. (Manual: 1.345/0.6745 = 1.994 M, "about 2M". The printed step sizes fit 2M exactly
+                 and not 1.994 M.) Come first, then the biweight steps from the last Huber weights.
+  biweight steps s = M/0.6745, u = e/s, c = 4.685 x tune/7, tune = 7; weight (1-(u/c)^2)^2 inside c, else 0.
+  stopping rule  largest absolute change of a weight between two steps: 0.05 for Huber (not in the manual; the printed logs stop at .0486 and
+                 go on at .0510), 0.01 for the biweight (Stata's default tolerance).
+  coefficients   one more weighted fit with the last weights.
+  pseudovalues   fit + lambda s w u / m; e from the last fit, w and s from the last biweight step; m = mean over all n of
+                 (1-(u/c)^2)(1-5(u/c)^2), 0 outside c; lambda = 1 + (k/n+)(1-m)/m with n+ = number of weights above 0.
+                 (n+ in place of n rests on one example, auto_mpg: the only published example at hand with weights of 0.)
+  errors         least squares of the pseudovalues on the regressors, SSR/(n-k).
+  interval       Student's t with n-k degrees of freedom, n counting weights of 0 and not the points dropped by Cook's distance;
+                 level 90, so the 0.95 point.
+Settled on three published outputs (auto_mpg, auto_mean, crime), then checked without a change on five more (schools, air_lnhc, air_hc,
+  air_hc_cut, air_five): all step sizes, coefficients, errors, intervals, counts and weights within 1 unit of the last printed digit.
+  Stata's own code file for the command was not opened.
+Further targets, wanted but not deciding: Table I rows (ii) 1.29, 0.07, 1.18 to 1.41, 54; (iii) 1.20, 0.08, 1.06 to 1.34, 50;
+  (iv) 1.31, 0.06, 1.20 to 1.42, 47. Text, article page 89: 1.32 with corporate data only; not significant with the overall labor share;
+  least squares without the outliers 0.28 (Figure VIII, Replication.do lines 683 to 686, weight above 0.25).
+Last step (equation 19, no code by the authors): change of the labor share = (1 - sL)(sigma - 1) xi, with sL = 0.60 (footnote 26),
+  xi = -0.25 (article pages 64 and 98), over 5 points. Also with the log of 0.75 and with the level 64% that the article prints for the start of
+  the corporate series, as a range of the choice. No match rule: "roughly half" is a phrase.
+
+FROZEN, part 3 (addition before any run on the data, Fri Dec 25 11:04:13 PST 2026).
+The article says on page 98 that the last step sets "the global labor share to the average level in our sample". The plan only had the 60 percent of footnote 26.
+So the last step is shown with: 0.60 (the plan's value, kept as the main line); the middle of the printed 64% and 59% (page 69); and our own average of the
+58 country means of the labor share. No match rule, as before.
+Further target, not deciding: the exact form (Replication.do lines 1144 to 1501), which the article says (page 89) differs from rows (i) to (iv) by -0.035 to 0.008.
+Further target, not deciding: median over countries of lhs1/rhs1, 1.41 (article page 90, footnote 20; Replication.do lines 694 to 695). Fri Dec 25 11:05:03 PST 2026, still before any run.
+
+CORRECTION, after the run (nothing in the rules changes): the sentence on "the average level in our sample" is on article page 99, not 98.
+
+CORRECTION by the second check, 25 December 2026 (nothing in the rules changes): auto_mpg is not the only example with weights of 0. The held-out example air_hc_cut
+has one too, and its printed errors fit n+ and not n.

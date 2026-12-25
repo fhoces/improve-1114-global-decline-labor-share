@@ -1,0 +1,30 @@
+Planted errors, one at a time, in a copy of the code (Fri Dec 25 11:06:31 PST 2026). Exit 1 = a deciding check failed.
+Independent look at the usual robust regressions, R 4.4.0, MASS::rlm on out/countries_row_i.tsv: Huber 1.11764, bisquare 1.24693 (error 0.07924).
+exit 1 | FAIL lines 6 | three countries not dropped |  ours 1.2265730 | authors 1.25
+exit 1 | FAIL lines 26 | at least 10 years in place of 15 |  ours 1.0255906 | authors 1.25
+exit 1 | FAIL lines 17 | overall labor share scaled 10 percent too low where it stands in for the corporate share |  ours 1.1967139 | authors 1.25
+exit 1 | FAIL lines 11 | US price of the BEA left out |  ours 1.2367444 | authors 1.25
+exit 1 | FAIL lines 21 | s in place of s/(1-s) |  ours 1.1366167 | authors 1.25
+exit 1 | FAIL lines 0 | Huber steps weight e, not |e| | 
+exit 1 | FAIL lines 1 | no Cook's distance |  ours 1.2466014 | authors 1.25
+exit 1 | FAIL lines 6 | lambda left out of the errors |  ours 1.2466014 | authors 1.25
+exit 1 | FAIL lines 14 | biweight tuning 6 in place of 7 |  ours 1.2487573 | authors 1.25
+exit 1 | FAIL lines 8 | 95 in place of 90 percent interval |  ours 1.2466014 | authors 1.25
+exit 1 | FAIL lines 15 | first year 1980 |  ours 1.1694445 | authors 1.25
+
+Second check, 25 December 2026: 14 other errors, planted by an agent that did not build the code. Each run with and without the folder of public examples.
+After "FAIL lines": number of checks that failed, countries and elasticity of row (i).
+range filter 0.01-0.99 removed | with examples: exit 1, FAIL lines 5 60 1.2443771 | without: exit 1, FAIL lines 5
+trend of the level, not the log, of the labor share | with examples: exit 1, FAIL lines 22 58 1.0831358 | without: exit 1, FAIL lines 22
+relative price upside down | with examples: exit 1, FAIL lines 12 58 0.7898788 | without: exit 1, FAIL lines 12
+own corporate share preferred to CLS | with examples: exit 0, FAIL lines 0 58 1.2462161 | without: exit 0, FAIL lines 0
+last year 2007 | with examples: exit 1, FAIL lines 25 36 1.0526876 | without: exit 1, FAIL lines 25
+years counted on the labor share alone | with examples: exit 0, FAIL lines 12 58 1.2466014 | without: exit 0, FAIL lines 12
+only Algeria dropped | with examples: exit 0, FAIL lines 0 58 1.2466014 | without: exit 0, FAIL lines 0
+Huber cut 1.345/0.6745 | with examples: exit 1, FAIL lines 1 58 1.2466026 | without: exit 0, FAIL lines 0
+k over all n in lambda | with examples: exit 1, FAIL lines 1 58 1.2466014 | without: exit 0, FAIL lines 0
+biweight stops at 0.05 | with examples: exit 1, FAIL lines 6 58 1.2424513 | without: exit 1, FAIL lines 5
+Huber steps skipped | with examples: exit 1, FAIL lines 2 58 1.2466427 | without: exit 0, FAIL lines 1
+median of |e| without centering | with examples: exit 1, FAIL lines 7 58 1.2456455 | without: exit 0, FAIL lines 6
+errors from the weighted fit, no pseudovalues | with examples: exit 1, FAIL lines 10 58 1.2466014 | without: exit 1, FAIL lines 9
+last step: s in place of 1 - s | with examples: exit 0, FAIL lines 0 58 1.2466014 | without: exit 0, FAIL lines 0

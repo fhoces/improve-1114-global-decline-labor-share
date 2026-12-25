@@ -1,0 +1,13 @@
+file	address	sha256
+originals/laborshare_replication.zip	https://www.dropbox.com/s/g0v4ohdzyq507r8/laborshare_replication.zip?dl=1 (linked from https://sites.google.com/site/loukaskarabarbounis/research)	41fe7f74d50eca0febebd5c91270d22ac7e4cf47b6805d8c321cd523a022a457
+inputs/Replication.do	in the zip	86514c42bb153f465a42fe050ae534d308c15287b65e71f9c07b4bbed5d480fe
+inputs/kn1data_replication.dta	in the zip, folder inputs	ab7b433e6e1b9adab3dacfb05cccfb58c8e66fbf7a9756d7d81c776206de529a
+inputs/labor_share.pdf	in the zip	cc5152213d17e9387a5092649755e0b16db7f63af735607f78e7a1b57f796c27
+inputs/examples/auto.dta	https://www.stata-press.com/data/r18/auto.dta	9487873bf65ef161421da15e32254d868cc6f09be919998dbfc3ebc2883396cd
+inputs/examples/crime.dta	https://stats.idre.ucla.edu/stat/data/crime.dta	7b4876527161d2974e077f7de841a63bf19b8aee31be36d1ac81c87231ea5911
+inputs/examples/elemapi2.dta	https://stats.idre.ucla.edu/stat/stata/webbooks/reg/elemapi2.dta	741cd23f940c34e833e3757f3afd24ca1446b39c65430ca33b00409e41e47cb2
+inputs/examples/airpol.dta	https://stats.idre.ucla.edu/stat/stata/examples/rwg/airpol.dta	27d3d2183e5f26f6d666cefbbd150eddb1748e8ceae62ec217fe7365328ff3aa
+printed output, auto_mpg and auto_mean	https://www.stata.com/manuals/rrreg.pdf	not kept
+printed output, crime	https://stats.oarc.ucla.edu/stata/dae/robust-regression/	not kept
+printed output, schools	https://stats.oarc.ucla.edu/stata/webbooks/reg/chapter4/regressionwith-statachapter-4-beyond-ols/	not kept
+printed output, air_*	https://stats.oarc.ucla.edu/stata/examples/rwg/rwgstata6/regression-with-graphics-by-lawrence-hamiltonchapter-6-robust-regression/	not kept

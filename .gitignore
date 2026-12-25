@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+*.dta
+*.do
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+# made by the program; it repeats country values derived from the authors' data
+improved/out/countries_row_i.tsv

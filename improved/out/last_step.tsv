@@ -1,0 +1,25 @@
+labor_share	level	price_change	sigma_from	sigma	points	share_of_5_points
+0.60, target of the model (footnote 26)	0.60000	-0.25 as printed	printed 1.25	1.25000	-2.50000	0.50000
+0.60, target of the model (footnote 26)	0.60000	-0.25 as printed	ours	1.24660	-2.46601	0.49320
+0.60, target of the model (footnote 26)	0.60000	-0.25 as printed	ours, low end	1.11361	-1.13607	0.22721
+0.60, target of the model (footnote 26)	0.60000	-0.25 as printed	ours, high end	1.37960	-3.79596	0.75919
+0.60, target of the model (footnote 26)	0.60000	log(1 - 0.25)	printed 1.25	1.25000	-2.87682	0.57536
+0.60, target of the model (footnote 26)	0.60000	log(1 - 0.25)	ours	1.24660	-2.83771	0.56754
+0.60, target of the model (footnote 26)	0.60000	log(1 - 0.25)	ours, low end	1.11361	-1.30731	0.26146
+0.60, target of the model (footnote 26)	0.60000	log(1 - 0.25)	ours, high end	1.37960	-4.36812	0.87362
+middle of the printed 64% and 59%	0.61500	-0.25 as printed	printed 1.25	1.25000	-2.40625	0.48125
+middle of the printed 64% and 59%	0.61500	-0.25 as printed	ours	1.24660	-2.37354	0.47471
+middle of the printed 64% and 59%	0.61500	-0.25 as printed	ours, low end	1.11361	-1.09347	0.21869
+middle of the printed 64% and 59%	0.61500	-0.25 as printed	ours, high end	1.37960	-3.65361	0.73072
+middle of the printed 64% and 59%	0.61500	log(1 - 0.25)	printed 1.25	1.25000	-2.76894	0.55379
+middle of the printed 64% and 59%	0.61500	log(1 - 0.25)	ours	1.24660	-2.73130	0.54626
+middle of the printed 64% and 59%	0.61500	log(1 - 0.25)	ours, low end	1.11361	-1.25828	0.25166
+middle of the printed 64% and 59%	0.61500	log(1 - 0.25)	ours, high end	1.37960	-4.20431	0.84086
+mean of the 58 country means (ours)	0.50891	-0.25 as printed	printed 1.25	1.25000	-3.06932	0.61386
+mean of the 58 country means (ours)	0.50891	-0.25 as printed	ours	1.24660	-3.02759	0.60552
+mean of the 58 country means (ours)	0.50891	-0.25 as printed	ours, low end	1.11361	-1.39478	0.27896
+mean of the 58 country means (ours)	0.50891	-0.25 as printed	ours, high end	1.37960	-4.66040	0.93208
+mean of the 58 country means (ours)	0.50891	log(1 - 0.25)	printed 1.25	1.25000	-3.53195	0.70639
+mean of the 58 country means (ours)	0.50891	log(1 - 0.25)	ours	1.24660	-3.48394	0.69679
+mean of the 58 country means (ours)	0.50891	log(1 - 0.25)	ours, low end	1.11361	-1.60502	0.32100
+mean of the 58 country means (ours)	0.50891	log(1 - 0.25)	ours, high end	1.37960	-5.36285	1.07257

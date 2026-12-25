@@ -1,0 +1,9 @@
+Huber 0.75418915
+Huber 0.18550731
+Huber 0.01666517
+Biweight 0.24918191
+Biweight 0.13986845
+Biweight 0.07512581
+Biweight 0.04651357
+Biweight 0.01315665
+Biweight 0.00538772
