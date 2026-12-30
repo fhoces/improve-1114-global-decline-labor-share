@@ -5,8 +5,8 @@
 | Study | The Global Decline of the Labor Share |
 | Authors | Loukas Karabarbounis and Brent Neiman, 2014 |
 | Version used | Quarterly Journal of Economics 129(1), 61-103, https://doi.org/10.1093/qje/qjt032, in the copy inside the authors' replication material |
-| Census score before | 4 of 7: code and data are public, and the code needs Stata, a licensed program |
-| Census score after | 6 of 7: the main estimate runs again with free software from the authors' processed data; marks "our translation; our code for the last step; the authors' processed data; values of the last step as printed" |
+| Census score before | 3 of 6: code and data are public, and the code needs Stata, a licensed program |
+| Census score after | 5 of 6: the main estimate runs again with free software from the authors' processed data; marks "our translation; our code for the last step; the authors' processed data; values of the last step as printed" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 4.25 dollars at API list prices: 2.60 for the searches, the code and its checks and 1.65 for the second check and this repository |
