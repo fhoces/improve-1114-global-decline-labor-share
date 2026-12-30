@@ -84,3 +84,7 @@ It takes less than a minute. The script stops with a message if the data file is
 - `improved/inputs`: the list of sources. No data.
 - `improved/out`: the results, the checks and the choices.
 - `improved/log`: the rules set before the first run, the checks of the first run, the planted errors and the run from a clean copy.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
